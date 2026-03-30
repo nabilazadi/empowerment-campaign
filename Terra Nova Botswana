@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hive & Harvest Initiative</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f2e8;
+      color: #2e4d34;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 40px;
+      text-align: center;
+    }
+    h1 {
+      color: #e0a106;
+      font-size: 36px;
+    }
+    h2 {
+      margin-top: 30px;
+    }
+    p {
+      line-height: 1.6;
+      font-size: 18px;
+    }
+    .highlight {
+      background-color: #fff3cd;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      background-color: #2e4d34;
+      color: white;
+      padding: 14px 24px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    
+    <h1>🌿 Hive & Harvest Initiative 🍯🍄</h1>
+
+    <p>
+      We are launching a sustainable agricultural project focused on 
+      <strong>mushroom cultivation and beekeeping</strong> to empower our local community.
+    </p>
+
+    <p>
+      Our vision is to create opportunities, promote food sustainability, 
+      and equip community members with practical skills that can generate income 
+      and long-term impact.
+    </p>
+
+    <h2>🌱 Our Goal</h2>
+
+    <div class="highlight">
+      We aim to raise <strong>$40,000</strong> to bring this project to life.
+    </div>
+
+    <p>
+      These funds will help us:
+      <br>• Rent land for operations  
+      <br>• Purchase essential equipment  
+      <br>• Train local community members  
+      <br>• Manage the early stages of the project  
+    </p>
+
+    <h2>🌍 Why It Matters</h2>
+
+    <p>
+      This initiative is more than just a business—it’s a step toward 
+      building a self-sustaining community, creating jobs, and supporting 
+      environmentally friendly farming practices.
+    </p>
+
+    <h2>🤝 How You Can Help</h2>
+
+    <p>
+      We invite you to support, partner with us, or share our mission 
+      with others who believe in sustainable growth and community empowerment.
+    </p>
+
+    <a href="#" class="button">Support Our Project</a>
+
+    <footer>
+      Thank you for being part of our journey 🌿
+    </footer>
+
+  </div>
+</body>
+</html>
